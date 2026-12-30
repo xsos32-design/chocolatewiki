@@ -1025,7 +1025,7 @@ D.KB=D.KB.filter(function(k){return k.id!=='t-rule';});var i=0;while(i<D.KB.leng
 (D.BRANDS||[]).forEach(function(b){if(b.talk&&X.ups[b.name]&&(!b.talk.upsell||/活動辦法公布前|^1[012] 月/.test(b.talk.upsell)))b.talk.upsell=X.ups[b.name];});
 try{el.textContent=JSON.stringify(D);}catch(e){}
 var t=document.getElementById('promotog');if(t)t.textContent='\u{1F3F7} 打開'+X.promo.tog;
-})();</script><script src="/promotion/deals.js?v=1"></script>
+})();</script><script src="/promotion/deals.js?v=2"></script>
 <script id="r445-pm-js">/* r445：巧克力 Push Money 換月；12 月名單到 12/31，1/1 起換 1 月。?now=2027-01-05 可預覽 */
 (function(){var now=new Date();try{var q=/[?&]now=(\d{4})-(\d{2})-(\d{2})/.exec(location.search);if(q)now=new Date(+q[1],+q[2]-1,+q[3],12);}catch(e){}
 var N=now>=new Date(2027,0,1),Z=now>=new Date(2027,1,1);window.__PMP=N?'2027/1/1–1/31':'2026/12/1–12/31';window.__PMN=N?'':'2027/1/1–1/31';if(!N)return;
